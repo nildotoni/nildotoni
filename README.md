@@ -67,6 +67,6 @@ Baixe vídeos do **TikTok, Instagram, YouTube** e mais de mil sites: cole o link
 
 💬 **Quer conversar sobre um projeto, uma ideia ou um bug?** Abra uma issue em qualquer repositório, que eu respondo!
 
-☕ Curtiu algum projeto? Um [cafezinho via PIX](https://livepix.gg/nilderas) ou um [sponsor](https://github.com/sponsors/nildotoni) ajuda muito, e uma ⭐ também!
+☕ Curtiu algum projeto? **Mande um cafezinho** via [PIX](https://livepix.gg/nilderas) ou pelo [GitHub Sponsors](https://github.com/sponsors/nildotoni). Uma ⭐ também ajuda muito!
 
 </div>

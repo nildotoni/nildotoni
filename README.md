@@ -52,6 +52,15 @@ Baixe vídeos do **TikTok, Instagram, YouTube** e mais de mil sites: cole o link
 | [📚 Casa do Código](https://github.com/nildotoni/orange-talents-03-template-casa-do-codigo) · [🔑 Pix KeyManager gRPC](https://github.com/nildotoni/orange-talents-03-template-pix-keymanager-grpc) | Desafios do bootcamp **Orange Talents (Zup)** | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white) ![gRPC](https://img.shields.io/badge/-gRPC-244c5a?logo=google&logoColor=white) |
 | [🌱 Spring Data](https://github.com/nildotoni/alura-spring-data) · [💬 Fórum](https://github.com/nildotoni/aluraspring_forum) | Estudos de Spring Boot e Spring Data | ![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white) |
 
+### 🐍 Atividade · Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nildotoni/nildotoni/output/github-snake-dark.svg">
+    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/nildotoni/nildotoni/output/github-snake.svg">
+  </picture>
+</p>
+
 ---
 
 <div align="center">
